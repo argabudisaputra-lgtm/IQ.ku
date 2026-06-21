@@ -1,0 +1,3 @@
+IQ.ku Web Apps running at http://localhost:3456
+Share page: http://localhost:3456/share
+Press Ctrl+C to stop
